@@ -2,6 +2,7 @@
 
 <div align="center">
 
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Yury%20Sidarenka&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Principal%20Enterprise%20Architect%20%E2%80%A2%20Cloud%20%E2%80%A2%20AI%20%E2%80%A2%20Platform&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Yury Sidarenka, Principal Enterprise Architect"/>
 
 <a href="https://yury.sidarenka.com">

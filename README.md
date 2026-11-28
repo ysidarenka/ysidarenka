@@ -21,7 +21,7 @@
 
 ---
 
-### 👋 About me
+### About me
 
 I'm an enterprise architect based in **Denver, Colorado**, with two decades in software, starting in C/C++ on embedded radio systems and growing into cloud, platform and AI architecture. For the last stretch of my career I've worked in **regulated lending** (student loan servicing, now mortgage), where systems have to be **secure, resilient and compliant** at the same time.
 
